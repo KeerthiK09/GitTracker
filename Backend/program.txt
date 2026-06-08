@@ -1,0 +1,7 @@
+cd Backend
+venv\Scripts\activate
+
+
+set SMTP_EMAIL=Kanchipatikeerthi@gmail.com
+set SMTP_PASSWORD=hltjhhnzdihfqurf
+
